@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>evrgv</title>
+        <style>
+          body{
+            height: 100vh;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+
+          }
+          .box{
+            width: 200px;
+            height:200px;
+            border: 2px solid black;
+            padding: 20px;
+            animation-name: box;
+          }
+        /* .box {
+  position: relativ3e;
+  background: rgb(0, 75, 109);
+} */
+.box {
+  /* width: 200px;
+  height: 100px; */
+  background: black;
+
+  animation: glow 1s infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    box-shadow: inset 0 0  10px 20px cyan;
+    background-color: rgb(21, 206, 243);
+  }
+  to {
+    box-shadow: inset 0 0  80x 10px cyan;
+    background-color: rgb(3, 54, 83);
+  }
+}
+        </style>
+    </head>
+    <body>
+            <div class="box"></div>
+        </div>
+    </body>
+</html>

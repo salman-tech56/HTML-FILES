@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>registeration-process</title>
+        <style>
+            *{
+                margin: 0px;
+                padding: 0px;
+            }
+            body{
+               background-color: rgba(207, 53, 53, 0.381);
+               overflow-y: hidden;
+               font-family: Arial, Helvetica, sans-serif;
+            }
+            ul{
+                display: flex;
+                flex-direction: row;
+                list-style: none;
+                gap: 60px;
+                margin-right: 50px;
+
+            }
+            ul li a{
+                text-decoration: none;
+                color: rgb(5, 10, 13);
+                color: aliceblue;
+            }
+            nav{
+                padding: 20px;
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                list-style: none;
+                background-color: rgba(49, 47, 50, 0.47);
+            }
+            .container{
+                margin-top: 200px;
+                display: flex;
+                flex-direction: row;
+                gap:50px;
+                justify-content: center;
+                align-items: center;
+            }
+            .box{
+                width:250px;
+                height:250px;
+                border:2px solid black;
+                border-bottom-left-radius: 30px;
+                border-bottom-right-radius: 30px;
+                border-bottom-width: 45px;
+                background-color: aliceblue;
+                animation-name: box;
+                animation-duration: 3s;
+                animation-timing-function: linear ease-in-out;
+                animation-iteration-count: infinite;
+                transition: 3s;
+            }  
+            div p{
+                margin-top:90px ;
+                margin-left: 10px;
+
+
+            }  
+            div button{
+                margin-top: 70px;
+                margin-left:70px;
+                background-color: rgba(18, 7, 225, 0.905);
+                width: 100px;
+                height: 40px;
+                color: white;
+                cursor: pointer;
+            }
+            .manos{
+                width: auto;
+                height: 140px;
+                background-color: black;
+                background-color: rgba(49, 47, 50, 0.47);
+                text-align: center;
+
+            }
+            h5{
+                margin: 10px;
+            }
+            .box:hover{
+                transform: scale(1.2);
+            }
+            @keyframes box{
+                0%{
+                    box-shadow: 0 0 40px 15px red;
+                }
+                14%{
+                     box-shadow: 0 0 40px 15px  rgb(181, 116, 4);
+                }
+                28%{
+                     box-shadow: 0 0 40px 15px rgb(205, 186, 12);
+                }
+                42%{
+                     box-shadow: 0 0 40px 15px rgb(39, 189, 9);
+                }
+                56%{
+                     box-shadow: 0 0 40px 15px rgb(9, 165, 237);
+                }
+                70%{
+                     box-shadow: 0 0 40px 15px rgb(8, 8, 143);
+                }84%{
+                     box-shadow: 0 0 40px 15px rgb(10, 2, 44);
+                }98%{
+                     box-shadow: 0 0 40px 15px rgb(14, 4, 62);
+                }
+            }
+        }
+            
+                
+        
+        </style>
+    </head>
+    <body>
+        <header>
+            <div class="manohead"></div>
+       <nav>
+        <p>PCDP PORTAL</p>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#world">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+       </nav>
+         </div>
+        </header>
+        <main>
+            <div class="container">
+                <div class="box">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                    <button>Buy Now $</button>
+                </div>
+                <div class="box">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                    <button>Buy Now $</button>
+                </div>
+                <div class="box">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+                    <button>Buy Now $</button>
+                </div>
+
+            </div>
+        </main>
+        <footer>
+            <div class="manos">
+                <p>@45676</p>
+                <h5>zzzzz@gmail.com  |  231242364</h5>
+            
+            </div>
+        </footer>
+    </body>
+</html>

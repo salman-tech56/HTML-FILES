@@ -1,0 +1,66 @@
+*{
+    margin:0px;
+    padding:0px
+}
+body{
+    background-color: rgb(34, 3, 23);
+    overflow-x: hidden;
+}
+.grid-container{
+    border: 2px solid white;
+    height:100vh; 
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+
+}
+.boxes{
+    display: grid;
+    grid-template-columns: 100px 100px 100px 100px;
+    grid-template-rows:100px 100px 100px ;
+    grid-gap: 20px;
+    grid-template-areas: 
+    "header1 header2 header3 header4"
+    "header5 header5 header6 header6"
+    "header7 header8 header9 header10";
+}
+.box-1{
+    background-color: aliceblue;
+    grid-area: header1;
+}
+.box-2{
+    background-color: aliceblue;
+    grid-area: header2;
+}
+.box-3{
+    background-color: aliceblue;    
+    grid-area: header3;
+}
+.box-4{
+    background-color: aliceblue;
+    grid-area: header4;
+}
+.box-5{
+    background-color: aliceblue;
+    grid-area: header5;
+}
+.box-6{
+    background-color: aliceblue;
+    grid-area: header6;
+}
+.box-7{
+    background-color: aliceblue;
+    grid-area: header7;
+}
+.box-8{
+    background-color: aliceblue;
+    grid-area: header8;
+}
+.box-9{
+    background-color: aliceblue;
+    grid-area: header9;
+}
+.box-10{
+    background-color: aliceblue;
+    grid-area: header10;
+}

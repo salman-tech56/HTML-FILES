@@ -1,0 +1,35 @@
+.container{
+    display:flex;
+    flex-direction:row;
+    margin:0;
+}
+.one{
+    margin
+
+}
+.two{
+
+    
+}
+.three{
+
+}
+.four{
+
+}
+.five{
+    flex-wrap: wrap;
+}
+.six{
+    
+        flex-wrap: wrap;
+    
+}
+.seven{
+    flex-grow: 1;
+    flex-wrap: wrap;
+}
+.eight{
+    flex-grow: 1;
+    flex-wrap: wrap;
+}
